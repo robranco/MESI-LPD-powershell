@@ -1,0 +1,891 @@
+Relatório iniciado em 29/01/2026 20:44:23
+----- a) Coletando dados de versão -----
+
+Name                           Value
+----                           -----
+PSVersion                      7.5.4
+PSEdition                      Core
+GitCommitId                    7.5.4
+OS                             Microsoft Windows 10.0.26200
+Platform                       Win32NT
+PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0…}
+PSRemotingProtocolVersion      2.3
+SerializationVersion           1.1.0.1
+WSManStackVersion              3.0
+
+
+
+----- b) Mostrando ajuda do comando update -----
+
+Name                              Category  Module                    Synopsis
+----                              --------  ------                    --------
+RegisterMicrosoftUpdate.ps1       External…                           RegisterMicrosoftUpdate.ps1 [[-TestHook] <Object>]…
+Update-Help                       Cmdlet    Microsoft.PowerShell.Core …
+Update-FormatData                 Cmdlet    Microsoft.PowerShell.Uti… …
+Update-List                       Cmdlet    Microsoft.PowerShell.Uti… …
+Update-TypeData                   Cmdlet    Microsoft.PowerShell.Uti… …
+Update-PSResource                 Cmdlet    Microsoft.PowerShell.PSR… Update-PSResource…
+Update-PSModuleManifest           Cmdlet    Microsoft.PowerShell.PSR… Update-PSModuleManifest…
+Update-PSScriptFileInfo           Cmdlet    Microsoft.PowerShell.PSR… Update-PSScriptFileInfo…
+Update-ModuleManifest             Function  PowerShellGet             …
+Update-Script                     Function  PowerShellGet             …
+Update-Module                     Function  PowerShellGet             …
+Update-ScriptFileInfo             Function  PowerShellGet             …
+Remove-AppxPackageAutoUpdateSett… Cmdlet    Appx                      Remove-AppxPackageAutoUpdateSettings…
+Get-AppxPackageAutoUpdateSettings Cmdlet    Appx                      Get-AppxPackageAutoUpdateSettings…
+Set-AppxPackageAutoUpdateSettings Cmdlet    Appx                      Set-AppxPackageAutoUpdateSettings…
+Update-MpSignature                Function  ConfigDefender            …
+Update-WIMBootEntry               Cmdlet    Dism                      Update-WIMBootEntry…
+Update-AutologgerConfig           Function  EventTracingManagement    …
+Update-EtwTraceSession            Function  EventTracingManagement    …
+Update-VMVersion                  Cmdlet    Hyper-V                   Update-VMVersion…
+Update-IscsiTargetPortal          Function  iSCSI                     …
+Update-IscsiTarget                Function  iSCSI                     …
+Update-LapsADSchema               Cmdlet    LAPS                      Update-LapsADSchema…
+Update-NetFirewallDynamicKeyword… Function  NetSecurity               …
+Update-NetIPsecRule               Function  NetSecurity               …
+Update-DscConfiguration           Function  PSDesiredStateConfigurat… …
+Update-SmbMultichannelConnection  Function  SmbShare                  …
+Update-HostStorageCache           Function  Storage                   …
+Update-StorageFirmware            Function  Storage                   …
+Update-StoragePool                Function  Storage                   …
+Update-Disk                       Function  Storage                   …
+Update-StorageProviderCache       Function  Storage                   …
+Update-StorageBusCache            Function  StorageBusCache           …
+Get-WindowsUpdateLog              Function  WindowsUpdate             …
+
+
+
+----- c) Mudando para C:\ -----
+
+Path
+----
+C:\
+
+
+
+----- d) Criando a pasta LPD -----
+A pasta C:\LPD já existia.
+
+
+----- e) Entrando na pasta LPD -----
+
+Path
+----
+C:\LPD
+
+
+
+----- f) Abrindo a chave HKCU -----
+
+Path
+----
+HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\
+
+
+
+----- g) Listando itens da chave -----
+
+    Hive: HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion
+
+Name                           Property
+----                           --------
+A9                             
+AAD                            
+AccountPicture                 SourceId : 534a968ca39ce07
+AccountsService                State : {
+                                         "Version":6,
+                                         "WnsChannelSuccess":false,
+                                         "WnsChannelSuccessDate":"",
+                                         "WnsChannelLastAttemptDate":"2026-01-29T13:45:07Z",
+                                         "WnsChannelRetryCount":7,
+                                         "WnsChannelRetryDate":"2026-01-30T13:45:07Z",
+                                         "WnsChannelUri":"",
+                                         "WnsChannelExpiryDate":"",
+                                         "WnsLastEtag":"",
+                                         "WnsLastTrackingId":"",
+                                         "CassWnsSuccess":false,
+                                         "CassWnsStatusCode":0,
+                                         "CassWnsSuccessDate":"",
+                                         "CassWnsLastAttemptDate":"",
+                                         "CassWnsRetryCount":0,
+                                         "CassWnsRetryDate":"",
+                                         "CassWnsPollingOverride":0,
+                                         "SubscriptionsSuccess":true,
+                                         "SubscriptionsStatusCode":206,
+                                         "SubscriptionsSuccessDate":"2026-01-23T21:05:55Z",
+                                         "SubscriptionsLastAttemptDate":"2026-01-23T21:05:55Z",
+                                         "SubscriptionsRetryCount":0,
+                                         "SubscriptionsRetryDate":"2026-02-20T21:05:54Z",
+                                         "SubscriptionsLastEtag":"b053db06-17e7-4530-8c6f-e9dc0af55010",
+                                         "SubscriptionsContext":"PT;pt-BR;pt-BR",
+                                         "SubscriptionsContextChangedDate":"2026-01-23T21:05:55Z",
+                                         "SubscriptionsPollingOverride":2419199,
+                                         "LastTriggerType":0,
+                                         "LastBackgroundTaskRunDate":"2026-01-29T13:45:07Z",
+                                         "IsEligibleAccountType":true,
+                                         "IneligibilityReason":0,
+                                         "EligibilityRetryCount":0,
+                                         "MaintenanceTaskDate":"2026-01-30T13:45:07Z",
+                                         "OnDemandRefreshScenario":"",
+                                         "LastOnDemandRefreshDate":"",
+                                         "OnDemandRefreshCount":0,
+                                         "OnDemandRefreshCV":""
+                                       }
+AccountState                   LastSetState : 12
+ActionFramework                
+ActivityDataModel              RebuildIndexerVersion : 21
+AdvertisingInfo                Enabled : 0
+App Paths                      
+AppBroadcast                   DefaultPlugInEventId : {488addc9-a211-450e-9e8d-718c317d9d7a}
+AppHost                        
+Applets                        
+ApplicationAssociationToasts   AppX6eg8h5sxqq90pv53845wmnbewywdqq5h_.3g2                                           : 0
+                               AppXk0g4vb8gvt7b93tg50ybcy892pge6jmt_.3g2                                           : 0
+                               AppXmk63adfvvewttqzmezsgagxtcyyr84tx_.3g2                                           : 0
+                               AppX6eg8h5sxqq90pv53845wmnbewywdqq5h_.3gp                                           : 0
+                               AppXk0g4vb8gvt7b93tg50ybcy892pge6jmt_.3gp                                           : 0
+                               AppXmk63adfvvewttqzmezsgagxtcyyr84tx_.3gp                                           : 0
+                               AppXk0g4vb8gvt7b93tg50ybcy892pge6jmt_.3gp2                                          : 0
+                               AppX6eg8h5sxqq90pv53845wmnbewywdqq5h_.3gpp                                          : 0
+                               AppXk0g4vb8gvt7b93tg50ybcy892pge6jmt_.3gpp                                          : 0
+                               AppXmk63adfvvewttqzmezsgagxtcyyr84tx_.3gpp                                          : 0
+                               AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k_.3mf                                           : 0
+                               AppXcdh38jxzbcberv50vxg2tg4k84kfnewn_.3mf                                           : 0
+                               AppXr0rz9yckydawgnrx5df1t9s57ne60yhn_.3mf                                           : 0
+                               AppXvhc4p7vz4b485xfp46hhk3fq3grkdgjg_.3mf                                           : 0
+                               AppX9v2an58zgtq78h18jgmp43b5gza6b2jp_.aac                                           : 0
+                               AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs_.aac                                           : 0
+                               AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs_.ac3                                           : 0
+                               AppX9v2an58zgtq78h18jgmp43b5gza6b2jp_.adt                                           : 0
+                               AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs_.adt                                           : 0
+                               AppX9v2an58zgtq78h18jgmp43b5gza6b2jp_.adts                                          : 0
+                               AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs_.adts                                          : 0
+                               AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs_.amr                                           : 0
+                               AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h_.arw                                           : 0
+                               WMP11.AssocFile.ASF_.asf                                                            : 0
+                               AppXk0g4vb8gvt7b93tg50ybcy892pge6jmt_.asf                                           : 0
+                               AppX6eg8h5sxqq90pv53845wmnbewywdqq5h_.avi                                           : 0
+                               AppXk0g4vb8gvt7b93tg50ybcy892pge6jmt_.avi                                           : 0
+                               AppXmk63adfvvewttqzmezsgagxtcyyr84tx_.avi                                           : 0
+                               AppXcdh38jxzbcberv50vxg2tg4k84kfnewn_.bmp                                           : 0
+                               AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h_.cr2                                           : 0
+                               AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h_.crw                                           : 0
+                               AppXcdh38jxzbcberv50vxg2tg4k84kfnewn_.dib                                           : 0
+                               AppXmk63adfvvewttqzmezsgagxtcyyr84tx_.divx                                          : 0
+                               docxfile_.docx                                                                      : 0
+                               AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs_.ec3                                           : 0
+                               AppXvepbp3z66accmsd0x877zbbxjctkpr6t_.epub                                          : 0
+                               AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h_.erf                                           : 0
+                               AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k_.fbx                                           : 0
+                               AppXcdh38jxzbcberv50vxg2tg4k84kfnewn_.fbx                                           : 0
+                               AppXr0rz9yckydawgnrx5df1t9s57ne60yhn_.fbx                                           : 0
+                               AppXvhc4p7vz4b485xfp46hhk3fq3grkdgjg_.fbx                                           : 0
+                               AppX9v2an58zgtq78h18jgmp43b5gza6b2jp_.flac                                          : 0
+                               AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs_.flac                                          : 0
+                               AppXcdh38jxzbcberv50vxg2tg4k84kfnewn_.gif                                           : 0
+                               AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k_.glb                                           : 0
+                               AppXcdh38jxzbcberv50vxg2tg4k84kfnewn_.glb                                           : 0
+                               AppXr0rz9yckydawgnrx5df1t9s57ne60yhn_.glb                                           : 0
+                               AppXvhc4p7vz4b485xfp46hhk3fq3grkdgjg_.glb                                           : 0
+                               AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k_.gltf                                          : 0
+                               AppXcdh38jxzbcberv50vxg2tg4k84kfnewn_.gltf                                          : 0
+                               AppXr0rz9yckydawgnrx5df1t9s57ne60yhn_.gltf                                          : 0
+                               AppXvhc4p7vz4b485xfp46hhk3fq3grkdgjg_.gltf                                          : 0
+                               AppX4hxtad77fbk3jkkeerkrm0ze94wjf3s9_.htm                                           : 0
+                               AppX4hxtad77fbk3jkkeerkrm0ze94wjf3s9_.html                                          : 0
+                               icofile_.ico                                                                        : 0
+                               PBrush_.ico                                                                         : 0
+                               AppXcdh38jxzbcbe…
+AppListBackup                  LastAppBackupListenerStartTime : 1769713647746
+                               IsMSAAttached                  : 1
+                               IsBackupEnabledAndMSAAttached  : 1
+                               LastSparkWingetRefreshDay      : 155256
+                               LastRun                        : 1769082592606
+                               BackupProfileId                : {68ea98d7-66dc-4484-a677-b76de5a9c98d}
+                               RestoreProfileId               :
+                               LastCompatBackupTime           : 1769714175946
+                               IsHybridAttached               : 0
+                               AccountType                    : 4
+Apps                           SelectedSort : 0
+AppSync                        
+Authentication                 
+BackgroundAccessApplications   Migrated : 4
+BitLocker                      
+CapabilityAccessManager        
+CDP                            RomeSdkChannelUserAuthzPolicy                            : 0
+                               NearShareChannelUserAuthzPolicy                          : 0
+                               EnableRemoteLaunchToast                                  : 1
+                               CdpUserSettingsVersion                                   : RS4
+                               LastKnownOSBuild4464a2e0ce3a417d                         : 26200
+                               CdpSessionUserAuthzPolicy                                : 0
+                               LastKnownOSBuild1be8304d2708e0d3                         : 22631
+                               LastKnownOSBuildAAD.f57c30e8-f289-435c-ae26-d6da6e42a538 : 19042
+                               LastKnownOSBuildAAD.86ceafdf-279f-48d9-8f91-cf90bb990ddc : 26200
+                               LastKnownOSBuildAAD.9441abaf-7335-4450-96c8-01b64f78bd91 : 26200
+Census                         StartTime    : 2026-01-20T16:39:51.076
+                               StartTimeBin : 134134007910760001
+                               ReturnCode   : 1
+                               RunCounter   : 57
+                               EndTime      : 2026-01-20T16:39:51.477
+ClickNote                      
+ClosedCaptioning               CaptionColor      : 1
+                               CaptionOpacity    : 1
+                               CaptionSize       : 2
+                               CaptionFontStyle  : 4
+                               CaptionEdgeEffect : 1
+                               BackgroundColor   : 2
+                               BackgroundOpacity : 2
+                               RegionColor       : 2
+                               RegionOpacity     : 4
+CloudExperienceHost            
+CloudStore                     Version     : 10
+                               VersionInit : 10
+Communications                 LastRegisteredProgId : AppX4t3n6teewhtndzr4h5x7vg9jcjkedh7c
+ContentDeliveryManager         FeatureManagementEnabled          : 0
+                               OemPreInstalledAppsEnabled        : 1
+                               PreInstalledAppsEnabled           : 1
+                               RotatingLockScreenEnabled         : 0
+                               RotatingLockScreenOverlayEnabled  : 1
+                               SilentInstalledAppsEnabled        : 1
+                               SoftLandingEnabled                : 1
+                               SystemPaneSuggestionsEnabled      : 1
+                               SlideshowEnabled                  : 0
+                               IdentityProvider                  : {ED4515F3-DA33-4717-9228-3D8668614BE6}
+                               SubscribedContent-338389Enabled   : 1
+                               SubscribedContent-338388Enabled   : 1
+                               PreInstalledAppsEverEnabled       : 1
+                               RemediationRequired               : 0
+                               SubscribedContent-88000326Enabled : 0
+                               DesktopSpotlightOemEnabled        : 0
+                               ContentDeliveryAllowed            : 1
+                               SubscribedContent-338393Enabled   : 0
+                               SubscribedContent-353694Enabled   : 0
+                               SubscribedContent-353696Enabled   : 0
+Cortana                        IsAvailable : 0
+CPSS                           
+CuratedTileCollections         
+DesktopSpotlight               DefaultCreatives        : [{"f":"raf","v":"1.0","rdr":[{"c":"CDMLite","u":"DesktopSpotlightSurface"}],"ad":{"landscapeImage":{"asset":"C:\\WINDOWS\\SystemAp
+                               ps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\DesktopSpotlight\\Assets\\Images\\image_0.jpg"},"portraitImage":{"asset":"C:\\WINDOWS\\SystemApps\\MicrosoftW
+                               indows.Client.CBS_cw5n1h2txyewy\\DesktopSpotlight\\Assets\\Images\\image_0.jpg"},"iconLabel":"Saiba mais sobre esta foto","iconHoverText":"Ilha de Nusa
+                               Penida, Indonésia\r\n© miniloc/iStock/Getty Images Plus\r\nClique com o botão direito do mouse para saber mais","title":"Pequenas? Quem
+                               disse?","description":"Nas águas cravejadas de arquipélagos do Mar de Java ao norte da Austrália estão as Pequenas Ilhas de Sonda. Embora esse arquipélago
+                               seja realmente menor do que as Grandes Ilhas de Sonda, que incluem lugares mais badalados como Java, Sumatra e Bornéu, as Ilhas Pequenas incluem uma série
+                               de locais conhecidos. Bali está entre eles, assim como Lombok e Timor. Você pode já ter ouvido também falar de Komodo, uma das ilhas menores do
+                               arquipélago, famosa pelos seus lagartos gigantescos.","copyright":"© miniloc / iStock / Getty Images
+                               Plus","likeGlyph":"","dislikeGlyph":"","ctaText":"Saiba mais","ctaUri":"https://www.bing.com/spotlight?spotlightId=MantaBayNusaPenidaIslandBali&q=Lesser+S
+                               unda+Islands&FORM=MC13ER","relatedContent":[{"glyph":"","label":"Mapear","actionUri":"https://www.bing.com/maps?osid=68b5adf3-0a1e-4655-91ed-ce0ec049c728&c
+                               p=-5.965754~96.503906&lvl=3&pi=0&imgid=aec3fdd6-b2cb-49e0-9b63-8135f1bebb05&v=2&sV=2&FORM=MC13ES"},{"glyph":"","label":"Ver mais
+                               fotos","actionUri":"https://www.bing.com/images/search?q=Lesser+Sunda+Islands&qft=+filterui:photo-photo&FORM=MC13ET"},{"glyph":"","label":"Ilhas da
+                               Indonésia","actionUri":"https://www.bing.com/search?q=how+many+islands+does+indonesia+have%3F&FORM=MC13EV"},{"glyph":"","label":"Explore Nusa Penida","acti
+                               onUri":"https://www.bing.com/travel/place-information?q=Pulau+Nusa+Penida&SID=d3c337ab-a4fb-c574-1af9-9647cae0be8b&FORM=MC13EU"}],"relatedHotspots":[{"glyph
+                               ":"","label":"","actionUri":""},{"glyph":"","label":""}],"entityId":"100"},"tracking":{"baseUri":"https://ris.api.iris.microsoft.com/v1/a/{ACTION}?PID=42582
+                               7255&CID=100&PG=IRIS000001.0000000820&&region=US&lang=EN-US&EID={EID}&ASID={ASID}&TIME={DATETIME}"},"prm":{"_id":"100","_imp":"https://arc.msn.com/v3/Delive
+                               ry/Events/Impression?PID=425827255&CID=100&BID=82185994&PG=IRIS000001.0000000820&LOCALE=EN-US&COUNTRY=US&ASID={ASID}","_flight":""}},{"f":"raf","v":"1.0","r
+                               dr":[{"c":"CDMLite","u":"DesktopSpotlightSurface"}],"ad":{"landscapeImage":{"asset":"C:\\WINDOWS\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\Des
+                               ktopSpotlight\\Assets\\Images\\image_1.jpg"},"portraitImage":{"asset":"C:\\WINDOWS\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\DesktopSpotlight\
+                               \Assets\\Images\\image_1.jpg"},"iconLabel":"Saiba mais sobre esta foto","iconHoverText":"Ronda, Espanha\r\n© Marcp_dmoz no Flickr/Getty Images\r\nClique
+                               com o botão direito para saber mais","title":"A cidade dividida","description":"Antigas civilizações usaram essa elevação montanhosa no sul da Península
+                               Ibérica como um local estratégico para fortalezas, com os romanos, os mouros e os visigodos, cada um dando sua contribuição para a cidade da Espanha
+                               moderna que chamamos de Ronda.","copyright":"© Marcp_dmoz on Flickr / Getty Images","likeGlyph":"","dislikeGlyph":"","ctaText":"Saiba mais","ctaUri":"http
+                               s://www.bing.com/spotlight?spotlightId=ParadordeRonda&q=ronda+spain&FORM=MC13ER","relatedContent":[{"glyph":"","label":"Mapear","actionUri":"https://www.bi
+                               ng.com/maps/?v=2&cp=39.169878~-3.930976&lvl=5&sty=b&q=Ronda%2C%20Spain&FORM=MC13ES"},{"glyph":"","label":"Ver mais
+                               fotos","actionUri":"https://www.bing.com/images/search?q=ronda+spain+images&FORM=MC13ET"},{"glyph":"","label":"Pontes da
+                               Espanha","actionUri":"https://www.bing.com/search?q=bridges+of+spain&FORM=MC13EU"},{"glyph":"","label":"Explorar a Andalusia","actionUri":"https://www.bing
+                               .com/travel/place-information?q=Andalusia&SID=b009454b-b921-1477-fbf3-ea4c66d409b5&FORM=MC13EV"}],"relatedHotspots":[{"glyph":"","label":"","actionUri":""},
+                               {"glyph":"","label":"","actionUri":""}],"entityId":"101"},"tracking":{"baseUri":"https://ris.api.iris.microsoft.com/v1/a/{ACTION}?PID=425827258&CID=101&PG=I
+                               RIS000001.0000000820&&region=US&lang=EN-US&EID={EID}&ASID={ASID}&TIME={DATETIME}"},"prm":{"_id":"101","_imp":"https://arc.msn.com/v3/Delivery/Events/Impress
+                               ion?PID=425827258&CID=101&BID=218005266&PG=IRIS000001.0000000820&LOCALE=EN-US&COUNTRY=US&ASID={ASID}","_flight":""}},{"f":"raf","v":"1.0","rdr":[{"c":"CDMLi
+                               te","u":"DesktopSpotlightSurface"}],"ad":{"landscapeImage":{"asset":"C:\\WINDOWS\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\DesktopSpotlight\\A
+                               ssets\\Images\\image_2.jpg"},"portraitImage":{"asset":"C:\\WINDOWS\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\DesktopSpotlight\\Assets\\Images\
+                               \image_2.jpg"},"iconLabel":"Saiba mais sobre esta foto","iconHove…
+DeviceEncryption               
+Diagnostics                    
+DIFxApp                        
+Dsh                            WidgetsStateLastRun : 134141884477531965
+                               IsPrelaunchEnabled  : 1
+                               PrelaunchDelay      : 60000
+Explorer                       AadAccountAttached                           : 1
+                               ExcludedFromStableAnaheimDownloadPromotionSL : 1
+                               ShellState                                   : {36, 0, 0, 0…}
+                               ExplorerStartupTraceRecorded                 : 1
+                               LogonCount                                   : 108
+                               UserSignedIn                                 : 1
+                               TelemetrySalt                                : 1
+                               AadAccountAttachedCache                      : 1
+                               SIDUpdatedOnLibraries                        : 1
+                               LocalKnownFoldersMigrated                    : 1
+                               GlobalAssocChangedCounter                    : 555
+                               AppReadinessLogonComplete                    : 1
+                               FirstRunTelemetryComplete                    : 1
+                               PostAppInstallTasksCompleted                 : 1
+                               SlowContextMenuEntries                       : {96, 36, 178, 33…}
+                               IrisClientRefresh                            : 1
+                               Browse For Folder Width                      : 318
+                               Browse For Folder Height                     : 344
+                               link                                         : {21, 0, 0, 0}
+Ext                            
+Extensions                     xlsx : C:\Program Files\Microsoft Office\Root\Office16\EXCEL.EXE
+                               xls  : C:\Program Files\Microsoft Office\Root\Office16\EXCEL.EXE
+                               mdb  : C:\Program Files\Microsoft Office\Root\Office16\MSACCESS.EXE
+                               mda  : C:\Program Files\Microsoft Office\Root\Office16\MSACCESS.EXE
+                               rtf  : C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE ^.rtf
+                               dot  : C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE ^.dot
+                               dotm : C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE ^.dotm
+                               dotx : C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE ^.dotx
+                               docm : C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE ^.docm
+                               docx : C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE ^.docx
+                               doc  : C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE ^.doc
+Feeds                          IsAnaheimEdgeInstalled                  : 1
+                               osLocale                                : pt-BR
+                               IsFeedsAvailable                        : 1
+                               ShellFeedsTaskbarViewMode               : 0
+                               HeadlinesOnboardingComplete             : 1
+                               CachedMUID                              : 41EFA55E7A97479581443F1497A92FBA
+                               DisabledReason                          : FeedsNotPresentOnServer
+                               FeedsBundleRefreshQueued                : 0
+                               FeedsBundleRefreshClearTemporaryWebData : 0
+                               IsBackgroundTaskUpdated                 : 1
+                               EdgeMUID                                : 1F31A2D2912161F63442B695906660F9
+                               IsLocationTurnedOn                      : 0
+                               DeviceTier                              : 1
+                               LastUserInteractedDate                  : 31-05-2022T20-53-08
+                               EdgeHandoffOnboardingComplete           : 0
+                               ActiveMUID                              : 313C8460DEE56CC52C628B97DF2B6D53
+                               ActiveId                                : 4464a2e0ce3a417d
+                               ActiveAccountId                         : 00034001803CAA08
+                               ActiveAuthority                         : consumers
+                               ActiveProfileName                       : Pessoal
+                               ActiveProfileInError                    : 0
+                               ActiveProfileId                         : Default
+FileAssociations               Version       : 2
+                               UserSid       : S-1-5-21-2086114969-3976083443-985596738-1001
+                               LastResetTime : {130, 200, 77, 190…}
+                               ResetCount    : 1
+FileHistory                    
+GameDVR                        KGLToGCSUpdatedRevision                   : 2425
+                               KGLRevision                               : 2425
+                               LastGameActivity                          : {64, 43, 119, 55…}
+                               AudioEncodingBitrate                      : 128000
+                               AudioCaptureEnabled                       : 1
+                               CustomVideoEncodingBitrate                : 4000000
+                               CustomVideoEncodingHeight                 : 720
+                               CustomVideoEncodingWidth                  : 1280
+                               AppCaptureEnabled                         : 0
+                               HistoricalBufferLength                    : 30
+                               HistoricalBufferLengthUnit                : 1
+                               HistoricalCaptureEnabled                  : 0
+                               HistoricalCaptureOnBatteryAllowed         : 1
+                               HistoricalCaptureOnWirelessDisplayAllowed : 1
+                               MaximumRecordLength                       : 72000000000
+                               VideoEncodingBitrateMode                  : 2
+                               VideoEncodingResolutionMode               : 2
+                               VideoEncodingFrameRateMode                : 0
+                               EchoCancellationEnabled                   : 1
+                               CursorCaptureEnabled                      : 1
+                               VKToggleGameBar                           : 0
+                               VKMToggleGameBar                          : 0
+                               VKSaveHistoricalVideo                     : 0
+                               VKMSaveHistoricalVideo                    : 0
+                               VKToggleRecording                         : 0
+                               VKMToggleRecording                        : 0
+                               VKTakeScreenshot                          : 0
+                               VKMTakeScreenshot                         : 0
+                               VKToggleRecordingIndicator                : 0
+                               VKMToggleRecordingIndicator               : 0
+                               VKToggleMicrophoneCapture                 : 0
+                               VKMToggleMicrophoneCapture                : 0
+                               VKToggleCameraCapture                     : 0
+                               VKMToggleCameraCapture                    : 0
+                               VKToggleBroadcast                         : 0
+                               VKMToggleBroadcast                        : 0
+                               MicrophoneCaptureEnabled                  : 0
+                               SystemAudioGain                           : 10000
+                               MicrophoneGain                            : 10000
+GamingConfiguration            
+Group Policy                   
+Group Policy Editor            
+Holographic                    
+ime                            
+ImmersiveShell                 TabletMode : 0
+Installer                      
+InstallService                 
+Internet Settings              CertificateRevocation    : 1
+                               DisableCachingOfSSLPages : 0
+                               IE5_UA_Backup_Flag       : 5.0
+                               PrivacyAdvanced          : 1
+                               SecureProtocols          : 10240
+                               EnableNegotiate          : 1
+                               MigrateProxy             : 1
+                               ProxyEnable              : 0
+                               ProxyOverride            : 127.0.0.1;localhost
+                               User Agent               : Mozilla/4.0 (compatible; MSIE 8.0; Win32)
+                               ZonesSecurityUpgrade     : {141, 223, 81, 225…}
+                               WarnonZoneCrossing       : 0
+                               LockDatabase             : 134045094728645571
+                               EnableHttp1_1            : 1
+IrisService                    LastContext             : &country=PT&locale=pt-BR&poptin=0&fmt=json&clr=cdmlite&MX_FlightIds=MD%3A283BAEF%2CME%3A33B9B30%2CME%3A3667C98%2CME%3A3667C9A%2CME
+                               %3A3667CA2%2CME%3A3667CA7%2CME%3A3667CAD%2CME%3A3536BD9%2CMD%3A2FE0A31%2CMD%3A2FE0A40%2CMD%3A2FE0A4F%2CMD%3A37B239D%2CMD%3A36AF640%2CMD%3A9999&andoptin=1&ar
+                               ch=AMD64&concp=1&d3dfl=D3D_FEATURE_LEVEL_12_1&devfam=Windows.Desktop&devfm=0&devosver=10.0.26200.7628&dinst=1749282102&dmret=0&drgng=193&flightbranch=&fligh
+                               tring=Retail&icluc=0&iepe=2&iste=2&kfbs=0%3B1%3B2&localid=w%3A4D7E3D50-23BB-A988-80E0-E689F2584E0B&oem=Inspiron%205590&oemmsf=Inspiron&oemn=Dell%20Inc.&oemn
+                               ame=Dell%20Inc.&osbranch=ge_release&oslocale=pt-BR&osret=1&ossku=Professional&osskuid=48&prccn=8&prccs=2304&prcmf=GenuineIntel&procm=Intel%28R%29%20Core%28T
+                               M%29%20i7-10510U%20CPU%20%40%201.80GHz&ram=32768&smbiosdm=Inspiron%205590&tinst=Client&tl=3&wasca=1&wascp=0&wascs=1&usri=7&pat=1&sac=1&wflights=IX%3A12C5C80
+                               4%3BIX%3A12C7D27D%3BIX%3A12C7DB7B%3BIX%3A12C7DBA8%3BIX%3A12C7DBD8%3BIX%3A12EB15A2%3BIX%3A12EF44C3%3BIX%3A02C7D288%3BIX%3A02D680B5&disphorzres=1920&dispsize=
+                               15.5&dispvertres=1080&ldisphorzres=2560&ldispvertres=2520&moncnt=2&cpdsk=225149&frdsk=37271&lo=2571619&tsu=340605
+                               LastContextDate         : 2026-01-29T20:27:56Z
+                               State                   : {
+                                                           "Version":4,
+                                                           "WnsChannelSuccess":false,
+                                                           "WnsChannelSuccessDate":"",
+                                                           "WnsChannelLastAttemptDate":"2026-01-29T13:45:20Z",
+                                                           "WnsChannelRetryCount":147,
+                                                           "WnsChannelRetryDate":"2026-01-30T13:45:20Z",
+                                                           "WnsChannelUri":"",
+                                                           "WnsChannelExpiryDate":"",
+                                                           "WnsChannelContext":"",
+                                                           "WnsLastEtag":"",
+                                                           "WnsLastTrackingId":"",
+                                                           "WnsInstallationId":"9EBB8D95F72F41AC8FF910CEEC1CE9FB",
+                                                           "IrisWnsSuccess":false,
+                                                           "IrisWnsStatusCode":0,
+                                                           "IrisWnsSuccessDate":"",
+                                                           "IrisWnsLastAttemptDate":"",
+                                                           "IrisWnsRetryCount":0,
+                                                           "IrisWnsRetryDate":"",
+                                                           "IrisActionSuccess":true,
+                                                           "IrisActionStatusCode":200,
+                                                           "IrisActionSuccessDate":"2026-01-25T10:43:26Z",
+                                                           "IrisActionLastAttemptDate":"2026-01-25T10:43:26Z",
+                                                           "IrisActionRetryCount":0,
+                                                           "IrisActionRetryDate":"2026-01-26T10:43:26Z",
+                                                           "LastTriggerType":4,
+                                                           "LastBackgroundTaskRunDate":"2026-01-29T13:45:20Z",
+                                                           "LastCacheCleanupDate":"2026-01-14T20:32:36Z"
+                                                         }
+                               IrisActionsRecord       : {
+                                                           "IrisActionsRecord":
+                                                           [
+                              
+                                                           ]
+                                                         }
+                               LastNotificationContent :
+                               IrisActionCreatives     :
+                               Configuration           : 2025-12-03T21:17:41Z
+                               WnsChannelRefreshTimer  : 2026-01-29T13:45:23Z
+                               Maintenance             : 2026-01-25T10:43:30Z
+                               UpdateTimer             : 2026-01-14T20:32:44Z
+Lock Screen                    LockAppAumId                                               : Microsoft.LockApp_cw5n1h2txyewy!WindowsDefaultLockScreen
+                               FirstLockAfterOSInstall                                    : 26100.ge_release.240331-1435
+                               TileMigrated                                               : 3
+                               SlideshowEnabled                                           : 0
+                               InboxAssetsVersion                                         : 2
+                               IsNewUserOrFirstLockSinceUpgradeFromWin10OrLower           : 0
+                               LockInstanceType                                           : 3
+                               HasLockCanvasWithRecommendationsMigratedFromDetailedStatus : 1
+                               MigratedFromDetailedStatus                                 : 0
+                               LockScreenWidgetsSystemCurationEnabled                     : 0
+                               PreplacedWidgetsAttempted                                  : 1
+                               HasMigratedDetailedStatus                                  : 1
+                               LockScreenWidgetsEnabled                                   : 0
+Lxss                           NatIpAddress        : 192.168.187.43
+                               OOBEComplete        : 1
+                               DefaultDistribution : {3f9f7ae6-796c-4848-ac08-5f53227a9922}
+M365Copilot                    AutoStartDelayEnabled : 0
+Mobility                       SilentPairingContractVersion : 1
+                               HasPreviouslyPaired          : 1
+                               PhoneLinkEnabled             : 1
+                               OptedIn                      : 1
+                               CrossDeviceEnabled           : 1
+                               ClipboardEnabledDevices_     :
+                               PairingContext               : {}
+Notifications                  TimestampWhenSeen : 134137279287519790
+OOBE                           
+PenWorkspace                   
+Policies                       
+PrecisionTouchPad              AAPThreshold          : 2
+                               CursorSpeed           : 10
+                               EnableEdgy            : 1
+                               LeaveOnWithMouse      : 1
+                               PanEnabled            : 1
+                               RightClickZoneEnabled : 1
+                               ScrollDirection       : 0
+                               TapAndDrag            : 1
+                               TapsEnabled           : 1
+                               TwoFingerTapEnabled   : 1
+                               ZoomEnabled           : 1
+Prelaunch                      AppList : {200, 64, 176, 28…}
+Privacy                        PrivacyConsentPresentationVersion            : 3
+                               PrivacyConsentSettingsValidMask              : 128
+                               PrivacyConsentSettingsVersion                : 5
+                               TailoredExperiencesWithDiagnosticDataEnabled : 0
+                               PersonalizedOffersEnabled                    : 0
+PushNotifications              MobileBroadbandNextResetDate     : 134116992000000000
+                               MobileBroadbandBillingCycleAware : 0
+                               MobileBroadbandLastResetDate     : 134141872409657723
+                               ToastEnabled                     : 1
+                               DatabaseMigrationCompleted       : 1
+RADAR                          CLResolutionInterval : 5
+                               DisplayInterval      : 1440
+RulesEngine                    
+Run                            GoogleDriveFS                                            : C:\Program Files\Google\Drive File Stream\120.0.1.0\GoogleDriveFS.exe --startup_mode
+                               GlassWire                                                : "C:\Program Files (x86)\GlassWire\glasswire.exe" -hide
+                               OneDrive                                                 : "C:\Users\rodri\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background
+                               SandboxiePlus_AutoRun                                    : "G:\Program Files\Sandboxie-Plus\SandMan.exe" -autorun
+                               Teams                                                    : "C:\Users\rodri\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe"
+                               msteams:system-initiated
+                               Adobe Acrobat Synchronizer                               : "C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe"
+                               MicrosoftEdgeAutoLaunch_C7C0BCE7BEDF55CF760F6A973140437A : "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --win-session-start
+RunNotification                StartupTNotiSecurityHealth                                           : 0
+                               StartupTNotiRtkAudUService                                           : 0
+                               StartupTNotiWavesSvc                                                 : 0
+                               StartupTNotiGoogleDriveFS                                            : 1
+                               StartupTNotiGlassWire                                                : 1
+                               StartupTNotiOneDrive                                                 : 1
+                               StartupTNotiSoftEther VPN Client Manager Startup.lnk                 : 3
+                               StartupTNotiSoftEther VPN Client UI Helper                           : 0
+                               StartupTNotiEEventManager                                            : 2
+                               StartupTNotiEPPCCMON                                                 : 0
+                               StartupTNotiAdobe Acrobat Synchronizer                               : 1
+                               StartupTNotiSandboxiePlus_AutoRun                                    : 1
+                               StartupTNotivmware-tray.exe                                          : 2
+                               StartupTNotiPDF24                                                    : 0
+                               StartupTNotiTeams                                                    : 1
+                               StartupTNotiMicrosoftEdgeAutoLaunch_C7C0BCE7BEDF55CF760F6A973140437A : 1
+RunOnce                        
+Screensavers                   
+Search                         CortanaMUID                   : MUID=5ec265433d1d45f193878c0d8846a10f
+                               SearchboxTaskbarMode          : 2
+                               SearchboxTaskbarModeCache     : 1
+                               InstalledWin32AppsRevision    : {997DEDBB-65F0-488D-97BC-6686D176AC8A}
+                               InstalledPackagedAppsRevision : {7C9C7391-B0BE-461F-9F63-C1DA2748F56E}
+                               CortanaStateLastRun           : {219, 180, 123, 105…}
+                               WebViewNavigationInProgress   : 0
+                               UsingFallbackBundle           : 0
+                               WebControlStatus              : 1
+                               WebControlSecondaryStatus     : 1
+                               SnrBundleVersion              : 2026.01.28.64550465
+                               IsWebView2                    : 1
+                               WebView2Version               : 144.0.3719.93
+                               WebView2RuntimeVersionType    : 2
+                               WebViewBundleType             : 0
+SearchSettings                 SafeSearchMode                               : 1
+                               WebSearchInstalled                           : 1
+                               MRUWebProviderApplicationUserModelId         :
+                               WebProviderLastNotificationBehavior          : 0
+                               WebProviderLastNotificationBehaviorTimestamp : 134141920770950197
+                               WebSearchInstalledVersion                    : 1.1.37.0
+                               HasSetWebSearchEnabledStateOnUpdate          : 1
+                               CurrentWebAccountId                          : H6mkLF_owdCipsRP40WpIY0_2fRHfW-Y1c6fbE52wfA
+                               LaunchLowILNextTime                          : 0
+                               IsRunningFullTrustApp                        : 1
+Security and Maintenance       MessageTime : 133949245905465647
+SharedWebView                  BrowserArguments : --disk-cache-size=52428800 --edge-webview-run-with-package-id --edge-webview-foreground-boost-opt-in --edge-webview-is-background
+                               --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection
+Shell Extensions               
+SignalManager                  
+SmartActionPlatform            
+SmartGlass                     UserAuthPolicy : 1
+Start                          VisiblePlaces            : {}
+                               ShowRecentList           : 1
+                               ShowFrequentList         : 0
+                               PlacesInitializedVersion : 2
+                               Migrated                 : 1
+                               Config                   : {226, 122, 225, 75…}
+                               LaunchSessionId          : {77342A7F-9B4C-46AA-9212-724CFAD93C96}
+StartLayout                    
+StartupNotify                  EnableStartupAppNotification : 0
+StorageSense                   
+Store                          PrimaryWebAccountId : 00034001803CAA08
+SystemSettings                 
+TaskFlow                       UpgradeVersion : 2
+TaskManager                    UseStatusSetting : 0
+                               Preferences      : {14, 0, 0, 0…}
+Telephony                      
+ThemeManager                   DllName               : C:\WINDOWS\resources\themes\Aero\Aero.msstyles
+                               PrePolicy-DllName     : C:\Windows\resources\themes\Aero\Aero.msstyles
+                               LMVersion             : 105
+                               LoadedBefore          : 1
+                               ThemeActive           : 1
+                               LastUserLangID        : 1046
+                               LastLoadedDPI         : 96
+                               LastLoadedDPIPlateaus : 1
+                               LastLoadedPPI         : 96
+                               ColorName             : NormalColor
+                               SizeName              : NormalSize
+Themes                         InstallVisualStyleColor     : NormalColor
+                               InstallVisualStyleSize      : NormalSize
+                               LastHighContrastTheme       : C:\WINDOWS\resources\Ease of Access Themes\hcblack.theme
+                               ThemeChangesDesktopIcons    : 1
+                               ThemeChangesMousePointers   : 1
+                               ThemesImagesBackupCompleted : 2
+                               ColorSetFromTheme           : 1
+                               WallpaperSetFromTheme       : 1
+                               CurrentTheme                : C:\Users\rodri\AppData\Local\Microsoft\Windows\Themes\Custom.theme
+                               SetupVersion                : 10
+UFH                            
+UnifiedConsent                 isAAD            : 0
+                               DEFAULTACCOUNT   : 00034001803CAA08
+                               NthWascTimestamp : {113, 244, 77, 158…}
+Uninstall                      
+UserLogonTracing               
+Vault                          VaultCDSMigration : 1
+VideoSettings                  EnableAutoEnhanceDuringPlayback : 1
+Webcheck                       
+Widgets                        TaskbarLottieEnabled : 0
+WindowProperties               
+WindowsCopilot                 AllowCopilotRuntime : 0
+WinTrust                       
+WSX                            
+
+
+
+----- h) Voltando para C:\LPD -----
+
+Path
+----
+C:\LPD
+
+
+
+----- i) Listando C:\\Windows -----
+
+    Directory: C:\Windows
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          29/08/2023    09:55                {0F05E98A-0E91-4DA4-A367-CE4E7BB6A9FB}
+d----          10/04/2022    21:57                {10CC107B-8C32-4A4E-BCCB-6A59996D982C}
+d----          30/08/2024    08:47                {15DA82A3-B124-45FA-A87D-51DB76178223}
+d----          19/07/2021    00:32                {1BC0F99A-3593-4A78-9397-A55D35037A2A}
+d----          12/11/2021    19:23                {2F366A08-5179-4948-A3AD-CB3F835A5AD5}
+d----          18/03/2023    10:49                {2F5EBA96-CA6C-4419-B6C7-B371018597FF}
+d----          10/08/2021    09:53                {427AB09C-B3AD-4EB7-9D73-6D584684FE91}
+d----          04/05/2024    12:56                {4655AD7C-3A48-450B-BF02-5990FB527976}
+d----          02/03/2021    21:19                {4AD4E1A9-DEDE-4B9F-A864-284E82E97C2D}
+d----          18/05/2021    18:26                {4CCD9D04-B59E-49D1-85EF-7867D86C58F5}
+d----          07/11/2023    15:25                {6125BA49-3837-4FD1-B84D-D8725F791C00}
+d----          11/03/2021    01:03                {6D0E596C-59BC-4529-917C-0B86AFC2823D}
+d----          01/12/2021    23:33                {A3A7E877-5D83-48DE-A4DE-104E7686018F}
+d----          05/06/2021    12:27                {A71C9B69-D780-4A7B-9531-624F10E8CBBE}
+d----          22/02/2024    15:26                {AA32861C-2C06-4CAE-BD98-45566E2627EC}
+d----          18/01/2023    07:29                {BB338279-F085-444B-8BA6-72BD08E03A9A}
+d----          15/05/2023    13:48                {C8DF7D5C-D8E1-4B2E-B133-81CCCF86D5CB}
+d----          05/06/2021    12:29                {CF8A543D-D96A-4576-B508-DC85C73C29AB}
+d----          10/09/2022    16:26                {E60F57DF-EE6E-4608-AD3F-EE6263AC8232}
+d----          02/03/2021    21:20                {E78AC032-4356-4C1D-820A-951B0B5EABF6}
+d----          03/11/2022    15:25                {EF4CA592-8656-46D8-A3BC-247BCF62E924}
+d----          15/03/2024    16:48                %LOCALAPPDATA%
+d----          07/06/2025    12:12                addins
+d----          07/06/2025    15:29                appcompat
+d----          28/01/2026    20:15                apppatch
+d----          29/01/2026    19:28                AppReadiness
+d----          26/01/2026    06:52                assembly
+d----          26/01/2026    06:48                bcastdvr
+d----          01/04/2024    08:34                Boot
+d----          01/04/2024    08:26                Branding
+d----          26/01/2026    06:48                BrowserCore
+d----          29/01/2026    14:25                CbsTemp
+d----          01/04/2024    17:16                Containers
+d----          09/03/2021    19:16                CSC
+d----          01/04/2024    08:26                Cursors
+d----          05/07/2025    11:01                debug
+d----          01/04/2024    08:34                diagnostics
+d----          03/12/2025    19:53                DiagTrack
+d----          01/04/2024    17:13                DigitalLocker
+d---s          07/06/2025    12:24                Downloaded Program Files
+d----          07/06/2025    16:16                en-US
+d----          07/06/2025    12:21                Firmware
+d-r-s          03/12/2025    19:53                Fonts
+d----          01/04/2024    08:26                GameBarPresenceWriter
+d----          01/04/2024    17:15                Globalization
+d----          01/04/2024    17:13                Help
+d----          01/04/2024    08:34                IdentityCRL
+d----          07/06/2025    12:17                IME
+d-r--          26/01/2026    06:48                ImmersiveControlPanel
+d----          03/12/2025    19:53                InboxApps
+d----          26/01/2026    06:55                INF
+d----          01/04/2024    08:34                InputMethod
+d----          05/06/2025    18:25                Internet Logs
+d----          01/04/2024    08:26                L2Schemas
+d----          11/12/2025    18:45                LiveKernelReports
+d----          29/01/2026    13:50                Logs
+d-r-s          07/06/2025    08:28                Media
+d----          07/06/2025    12:17                Microsoft
+d----          04/10/2025    12:33                Microsoft Antimalware
+d----          29/01/2026    08:51                Microsoft.NET
+d----          01/04/2024    08:26                Migration
+d----          01/04/2024    08:26                ModemLogs
+d----          02/03/2021    21:13                nvmup
+d----          07/06/2025    12:12                OCR
+d-r--          01/04/2024    08:26                Offline Web Pages
+d----          23/11/2025    12:01                Panther
+d----          01/04/2024    08:26                Performance
+d----          01/04/2024    08:34                PLA
+d----          03/12/2025    19:53                PolicyDefinitions
+d----          29/01/2026    20:29                Prefetch
+d----          03/12/2025    19:53                Provisioning
+d----          07/06/2025    16:16                pt-BR
+d----          07/06/2025    08:29                Registration
+d----          01/04/2024    17:16                RemotePackages
+d----          01/04/2024    08:26                rescache
+d----          01/04/2024    08:34                Resources
+d----          01/04/2024    08:26                SchCache
+d----          07/06/2025    12:21                schemas
+d----          01/04/2024    17:16                security
+d----          07/06/2025    12:20                ServiceProfiles
+d----          29/01/2026    14:24                ServiceState
+d----          03/12/2025    19:53                servicing
+d----          07/06/2025    12:24                Setup
+d----          03/12/2025    19:53                ShellComponents
+d----          03/12/2025    19:53                ShellExperiences
+d----          01/04/2024    08:34                SKB
+d----          07/06/2025    08:41                SoftwareDistribution
+d----          01/04/2024    08:26                Speech
+d----          01/04/2024    08:26                Speech_OneCore
+d----          01/04/2024    08:26                System
+d----          29/01/2026    19:07                System32
+d----          07/06/2025    12:17                SystemApps
+d----          26/01/2026    06:48                SystemResources
+d----          29/01/2026    20:06                SystemTemp
+d----          26/01/2026    06:48                SysWOW64
+d----          01/04/2024    08:26                TAPI
+d----          05/01/2026    16:20                Tasks
+d----          29/01/2026    20:40                Temp
+d----          01/04/2024    08:26                tracing
+d----          03/09/2025    18:43                twain_32
+d----          15/10/2024    19:22                twain_64
+d----          03/12/2025    19:54                UUS
+d----          01/04/2024    08:26                Vss
+d----          01/04/2024    08:26                WaaS
+d----          01/04/2024    08:34                Web
+d----          26/01/2026    06:50                WinSxS
+d----          03/12/2025    19:54                WUModels
+-a---          09/07/2025    10:16         126976 bfsvc.exe
+-a--s          29/01/2026    20:06          67584 bootstat.dat
+-a---          07/12/2019    09:10          29857 CoreSingleLanguage.xml
+-a---          03/03/2021    01:46             12 csup.txt
+-----          03/12/2025    19:58            340 DtcInstall.log
+-a---          11/12/2025    19:17        3191352 explorer.exe
+-a---          02/12/2025    18:32        1081344 HelpPane.exe
+-a---          07/06/2025    12:15          40960 hh.exe
+-a---          22/02/2024    15:24              0 invcol.tmp
+-a---          01/04/2024    08:22          43131 mib.bin
+-a---          02/12/2025    18:32         360448 notepad.exe
+-a---          29/09/2020    00:59           1951 NvContainerRecovery.bat
+-a---          11/10/2025    22:14            351 PAGa4.dat
+-a---          29/01/2026    14:24          62826 PFRO.log
+-a---          01/04/2024    08:22          25359 Professional.xml
+-a---          05/05/2022    20:56             36 progress.ini
+-a---          02/12/2025    18:32         585728 regedit.exe
+-a---          19/12/2019    22:07        2877104 RtlExUpd.dll
+-a---          17/07/2025    22:29           2348 Sandboxie.ini
+-a---          29/01/2026    20:06         368981 setupact.log
+-a---          23/11/2025    17:35              0 setuperr.log
+-a---          02/12/2025    18:32         229376 splwow64.exe
+-a---          07/12/2019    09:12            219 system.ini
+-a---          02/12/2025    18:33          96768 twain_32.dll
+-a---          11/10/2025    22:07            117 win.ini
+-a---          29/01/2026    20:02            276 WindowsUpdate.log
+-a---          07/06/2025    11:38          12288 winhlp32.exe
+-a---          01/04/2024    17:16         316640 WMSysPr9.prx
+
+
+
+----- j) Listando logs em C:\\Windows -----
+
+    Directory: C:\Windows
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-----          03/12/2025    19:58            340 DtcInstall.log
+-a---          29/01/2026    14:24          62826 PFRO.log
+-a---          29/01/2026    20:06         368981 setupact.log
+-a---          23/11/2025    17:35              0 setuperr.log
+-a---          29/01/2026    20:02            276 WindowsUpdate.log
+
+
+
+----- k) Arquivos maiores que 1MB -----
+
+    Directory: C:\Windows
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          11/12/2025    19:17        3191352 explorer.exe
+-a---          02/12/2025    18:32        1081344 HelpPane.exe
+-a---          19/12/2019    22:07        2877104 RtlExUpd.dll
+
+
+
+----- l) Ano bissexto 2031? -----
+False
+
+
+----- m) Diferença até 31/12/2025 -----
+
+Days              : -29
+Hours             : -20
+Minutes           : -44
+Seconds           : -24
+Milliseconds      : -895
+Ticks             : -25802648951704
+TotalDays         : -29,8641770274352
+TotalHours        : -716,740248658444
+TotalMinutes      : -43004,4149195067
+TotalSeconds      : -2580264,8951704
+TotalMilliseconds : -2580264895,1704
+
+
+
+----- n) Mostrando diferença calculada -----
+
+Days              : -29
+Hours             : -20
+Minutes           : -44
+Seconds           : -24
+Milliseconds      : -895
+Ticks             : -25802648951704
+TotalDays         : -29,8641770274352
+TotalHours        : -716,740248658444
+TotalMinutes      : -43004,4149195067
+TotalSeconds      : -2580264,8951704
+TotalMilliseconds : -2580264895,1704
+
+
+
+----- o) Criando comLets.log -----
+
+    Directory: C:\LPD
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          29/01/2026    20:44              0 comLets.log
+
+
+
+----- p) Propriedades do executedComLets.log -----
+
+    Directory: G:\branco\GitHub\MESI-LPD-powershell
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          29/01/2026    20:44          63065 executedComLets.log
+
+
+
+----- q) Medindo pesquisa por img0.jpg -----
+
+Days              : 0
+Hours             : 0
+Minutes           : 0
+Seconds           : 32
+Milliseconds      : 481
+Ticks             : 324810350
+TotalDays         : 0,000375937905092593
+TotalHours        : 0,00902250972222222
+TotalMinutes      : 0,541350583333333
+TotalSeconds      : 32,481035
+TotalMilliseconds : 32481,035
+
+
+
