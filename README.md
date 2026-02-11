@@ -40,6 +40,14 @@ Repositório com os exercícios do laboratório MESI LPD resolvidos em PowerShel
 - **Objetivo:** Alternar o estado do serviço Print Spooler (inicia se estiver parado e vice-versa).
 - **Abordagem:** Define funções simples para obter/alternar o serviço, valida privilégios administrativos, tenta relançar o script elevado via UAC quando necessário e mantém a janela aberta com `Read-Host` ao final para que o usuário veja o histórico.
 
+### 26716-LPD-powershell-lab2.1meusLoginsCompleto.ps1
+- **Objetivo:** Monitorizar continuamente os eventos de conta (`Security`) para IDs 4624, 4625, 4634, 4647, 4648, 4672 e 4720, mantendo um histórico completo com exportação em TXT/CSV/HTML.
+- **Abordagem:** Cria automaticamente uma pasta ISO por execução, recolhe os eventos com metadados (tipo, logon type, descrição, origem, máquina) e inclui resumos enriquecidos por utilizador e por ID. As tabelas de resumo por utilizador agora exibem duas colunas extra (`MaisAntigo`, `MaisRecente`) destacando o primeiro e o último evento daquele utilizador, simplificando auditorias.
+
+### 26716-LPD-powershell-lab2.2-meusLoginsEntreDatas.ps1
+- **Objetivo:** Recolher os mesmos eventos de conta, porém limitados a um intervalo de datas definido pelo utilizador, com o mesmo conjunto de exportações.
+- **Abordagem:** Valida o intervalo escolhido contra os limites reais do log de segurança, reaproveita os conversores e exportadores do script completo e gera relatórios com os mesmos resumos enriquecidos (incluindo as colunas `MaisAntigo`/`MaisRecente` por utilizador), garantindo consistência entre os dois relatórios.
+
 ### 26716-LPD-powershell-lab-1.2-a-9.ps1
 - **Objetivo:** Reunir todas as instruções do laboratório 1.2–1.9 em um único fluxo automatizado.
 - **Abordagem:** Inclui `-StepByStep` para pausar cada fase, reutiliza helpers (`Executar-Comando`, `Registrar-Resultado`, `Mostrar-Passo`), recria `criarTXTs.ps1` e `spoolerOnOff.ps1` quando necessário, executa a lógica de arquivos/pastas em `C:\LPD`, remove `temp` ao final e direciona o usuário ao log consolidado.
