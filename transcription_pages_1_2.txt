@@ -1,0 +1,65 @@
+===== PAGE 1 =====
+
+Instituto Politécnico de Beja
+Mestrado em Engenharia de Segurança Informática
+Linguagens de Programação Dinâmicas
+
+Trabalho Individual Laboratorial
+
+POWERSHELL SCRIPTING
+10 de fevereiro de 2025 – Época Normal
+
+Notas relativas às questões práticas:
+• A entrega deve ser efetuada no moodle até a hora indicada durante a avaliação em formato ZIP com o nome [número de aluno].[nome].zip, onde deve substituir os elementos adequados com os seus dados. O ficheiro zip deve conter o documento pdf preenchido com as suas respostas e screenshots, bem como todos os ficheiros criados durante a avaliação.
+• Crie um documento pdf com o conteúdo do script que utilizou para fazer o que é pedido na alínea, os comandos e imagens de ecrã (screenshots) dos resultados da execução de cada opção, comando ou script, demonstrando assim o funcionamento do script.
+  Todos os exercícios devem ser realizados, de preferência, com a versão do PowerShell 5.1, dentro de uma pasta para tal (/LPD-PS/).
+• A avaliação é individual. A resolução também deve ser! Durante o TIL, permite-se a consulta de material disponível no moodle ou na web, mas qualquer comunicação é expressamente proibida e levará à anulação do teste e reprovação na unidade curricular.
+
+Crie um script em PowerShell de nome “Nº-Nome.ps1”.
+
+[20 valores] Pretende-se que este script contenha:
+
+1. [0,5 valores] Em comentário nas primeiras 5 linhas, coloque a finalidade do script e os dados do seu autor;
+2. [1 valor] Crie uma função que valide se o script está a ser executado em modo de administrador.
+   Se a resposta for negativa, apresente a mensagem para ser executado com esses privilégios,
+   fechando a execução atual e voltando a executar o mesmo script já em modo de administrador;
+3. [1 valor] Um menu com todas as funções necessárias e que será surgir no início da execução do script e recorrentemente (o aspeto gráfico do menu será valorizado);
+4. [2 valores] Todos os outputs, devem:
+   4.1. Ser apresentados no ecrã, no ficheiro “Nome-TIL-PS.log”, e também para um relatório em HTML, em formato tabela cor verde e branca, com todas as informações recolhidas;
+   4.2. Todos os outputs, ecrã e ficheiro “Nome-TIL-PS.log”, devem ser antecedidos de uma descrição do tipo: (Ex.: #==# Descrição #==#);
+
+
+===== PAGE 2 =====
+
+5. INFORMAÇÕES DO SISTEMA
+Deve apresentar as informações seguintes:
+
+5.1. [1 valor] Sistema Operativo
+     Apresente: Caption, Version, InstallDate, LastBootUpTime e SerialNumber;
+5.2. [1 valor] Timezone (apresente um resultado semelhante a: “0 (UTC+00:00) Dublin, Edinburgh, Lisbon, London”);
+5.3. [1 valor] Variáveis de ambiente (Liste apenas o “Name” e o “Value”, em formato tabela);
+5.4. [1 valor] Utilizadores do sistema (Apresente apenas o Nome, SID e Último Logon);
+5.5. [1 valor] Processos – Listagem dos processos ativos, ordenado pelo processamento
+     (Apresente apenas: “Name, Description, Id, CPU” em formato tabela);
+5.6. [1 valor] Tarefas agendadas – Liste as tarefas agendadas.
+
+6. MONITORIZAÇÃO DO SISTEMA
+Deve monitorizar o sistema de modo a alertar o utilizador, através de uma mensagem no ecrã e
+um email, sempre que existir:
+Nota: deve ser configurado o email.
+
+6.1. [1.0v] Nesta opção o script deve ser executado através de uma tarefa agendada no início do login do utilizador.
+6.2. [1.0v] Nova tentativa de login falhada (ID: 4625);
+6.3. [1.0v] Nova execução por cmd;
+6.4. [1.0v] Nova execução por PowerShell;
+6.5. [1.0v] Instalação de nova tarefa agendada (ID: 4698);
+6.6. [1.0v] Instalação de novo serviço (ID: 7045).
+
+7. Sair do Script
+7.1. [1.0v]. Crie uma função que armazene no ficheiro history.log, o histórico de todos os comandos na notação base64;
+7.2. [1.5v] Crie uma função “Hashing”, que calcule a hash SHA256 dos ficheiros criados ao longo da execução do script, que o utilizador selecionar a opção Sair e o armazene num ficheiro com a extensão “fileHash.sha256”;
+7.3. [1.0v] Crie uma função “Sair”, que antes de terminar o script, deverá:
+     7.3.1. Limpar o ecrã;
+     7.3.2. Apresentar o tempo que decorreu desde que o utilizador iniciou o programa;
+
+Envie para o moodle um ficheiro zip com TODOS os ficheiros criados e o documento pdf!
