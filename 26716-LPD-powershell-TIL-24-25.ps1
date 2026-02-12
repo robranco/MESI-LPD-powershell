@@ -1,7 +1,7 @@
 <#
 IPBEJA _ MESI _ ESTIG
 LPD PowerShell
-26716 - Rodrigo Branco
+26716 - 
 #>
 $isAdmin = Test-IsElevated
 if ($isAdmin) {
